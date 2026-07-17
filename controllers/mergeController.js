@@ -1,5 +1,5 @@
 const db = require('../utils/database');
-const bcrypt = require('bcrypt');
+const bcrypt = require('bcryptjs');
 
 
 //CONTROLLER UNTUK AGAMA

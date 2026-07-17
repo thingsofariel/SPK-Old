@@ -2,7 +2,7 @@
 // "type": "module"
 
 import User from "../models/user.model.js";
-import bcrypt from 'bcrypt'
+import bcrypt from 'bcryptjs'
 import { login } from "../services/user.services.js";
 
 export const loginPage = (req, res) => {

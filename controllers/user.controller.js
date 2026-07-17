@@ -1,5 +1,5 @@
 
-import bcrypt from 'bcrypt'; // Import library bcryptjs untuk enkripsi password
+import bcrypt from 'bcryptjs'; // Import library bcryptjs untuk enkripsi password
 import * as userService from '../services/user.services.js'
 
 
